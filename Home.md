@@ -12,7 +12,7 @@ Vellumli is a fork of [Patchouli](https://github.com/VazkiiMods/Patchouli) by Va
 | Minecraft | Loader | Vellumli | Branch |
 |---|---|---|---|
 | 26.2 | NeoForge 26.2.0.57 | 1.2.0 | `minecraft/26.2/neoforge-26.2.0.57/main` |
-| 1.21.1 | NeoForge 21.1.249 | 1.0.0 | `minecraft/1.21.1/neoforge-21.1.249/main` |
+| 1.21.1 | NeoForge 21.1.249 | 1.0.2 | `minecraft/1.21.1/neoforge-21.1.249/main` |
 
 Book JSON, page types, text formatting, templates and configuration are the same in every version; only the Java API differs, see [API](API).
 
@@ -23,7 +23,7 @@ Book JSON, page types, text formatting, templates and configuration are the same
 | Minecraft | 1.21.1, 26.2 |
 | NeoForge | 21.1.249+, 26.2.0.57+ |
 | Java | 21+ (1.21.1), 25+ (26.2) |
-| Vellumli | 1.0.0 (1.21.1), 1.2.0 (26.2) |
+| Vellumli | 1.0.2 (1.21.1), 1.2.0 (26.2) |
 | Required dependencies | None (dependency-free by design) |
 | JEI | Optional (searchable-book compatibility only) |
 
@@ -56,3 +56,6 @@ assets/<namespace>/vellumli_books/<book>/en_us/templates/<id>.json
 ```
 
 The `<namespace>` of the book id is the mod id that ships the manifest. For external books (loose books placed directly in `.minecraft/vellumli_books/`) the contents live next to the manifest instead, under an `en_us` folder.
+
+---
+Vellumli is a fork of [Patchouli](https://github.com/VazkiiMods/Patchouli) by Vazkii and williewillus. This documentation is licensed under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). Not affiliated with or endorsed by the Patchouli authors.
