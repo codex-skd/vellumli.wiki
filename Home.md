@@ -21,7 +21,7 @@ Book JSON, page types, text formatting, templates and configuration are the same
 | Component | Version |
 |---|---|
 | Minecraft | 1.21.1, 26.2 |
-| NeoForge | 21.1.249+, 26.2.0.57+ |
+| NeoForge | 21.1.259+, 26.2.0.57+ |
 | Java | 21+ (1.21.1), 25+ (26.2) |
 | Vellumli | 1.0.2 (1.21.1), 1.2.0 (26.2) |
 | Required dependencies | None (dependency-free by design) |
