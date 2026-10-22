@@ -12,7 +12,7 @@ Vellumli is a fork of [Patchouli](https://github.com/VazkiiMods/Patchouli) by Va
 | Minecraft | Loader | Vellumli | Branch |
 |---|---|---|---|
 | 26.2 | NeoForge 26.2.0.57 | 1.2.0 | `minecraft/26.2/neoforge-26.2.0.57/main` |
-| 1.21.1 | NeoForge 21.1.249 | 1.0.2 | `minecraft/1.21.1/neoforge-21.1.249/main` |
+| 1.21.1 | NeoForge 21.1.259 | 1.0.3 | `minecraft/1.21.1/neoforge-21.1.259/main` |
 
 Book JSON, page types, text formatting, templates and configuration are the same in every version; only the Java API differs, see [API](API).
 
