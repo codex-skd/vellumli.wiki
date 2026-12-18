@@ -52,6 +52,16 @@ VellumliAPI.get().openBookEntry(player, bookId, entryId, page);
 
 The `$(...)` command syntax, color codes, links, tooltips and macros are unchanged from Patchouli. See [Text formatting](Text-Formatting). The in-game editor's info text still points at the upstream Patchouli wiki for control codes; use the local page instead.
 
+## Patchouli compatibility (NeoForge 26.1.2, 26.2, 26.3 and 1.21.1)
+
+Recent NeoForge builds also work as a drop-in stand-in for Patchouli:
+
+- Books in the original `patchouli_books` folder and the `patchouli:` page/component types are read as they are, so existing Patchouli books need no migration.
+- The `patchouli:guide_book` item and the `patchouli:book` component exist as aliases when Patchouli is absent.
+- The jar declares the mod id `patchouli` and ships a `vazkii.patchouli.api.PatchouliAPI` stub that forwards to `VellumliAPI`, so mods that require or call Patchouli run on Vellumli alone.
+
+**Do not install Vellumli together with the real Patchouli**: both use the mod id `patchouli` and the game will not start.
+
 ## Features not present in Vellumli
 
 - **Multiblocks:** the `vellumli:multiblock` page type and the in-world multiblock preview system are not ported. The multiblock API methods exist but are stubs that return `null` or do nothing.
